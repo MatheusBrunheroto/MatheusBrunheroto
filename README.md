@@ -17,12 +17,12 @@
 | $$  | $$|  $$$$$$$| $$| $$|  $$$$$$/
 |__/  |__/ \_______/|__/|__/ \______/                                                                    
 
-Welcome to my page! I'm Matheus, an aspiring pentester from São Paulo, Brazil
+Welcome to my page! I'm Matheus, a pentester from São Paulo, Brazil
 
 --/\/--/\/--/\/--/\/--/\/--/\/--/\/--/\/--/\/--/\/--/\/--/\/--
 
 About me:
-I have been programming since 2022 and am currently working my way into the field of cybersecurity.
+I have been programming since 2022.
 I am passionate about Linux and have a strong interest in operational systems, low-level programming languages,
 computer networks, back-end development and cybersecurity.
 
@@ -33,12 +33,12 @@ computer networks, back-end development and cybersecurity.
 ┃  ┏━┃┃ ┃┃ ┃┃ ┃┏━┃┃ ┃┏━┛━━┃
 ━━┛┛ ┛┛ ┛━━┛━━┛┛ ┛━━┛━━┛━━┛   
 Languages I have experience with:
-[] - C++
+[] - Go
 [] - Python
-[] - Rust
-[] - Golang
-[] - Java
+[] - C++
 [] - Bash
+[] - Rust
+[] - Java
 ```
 
 [![HackerOne](https://img.shields.io/badge/Hackerone-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/matheuzin)
